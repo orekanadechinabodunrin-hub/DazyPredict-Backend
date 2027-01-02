@@ -1,0 +1,317 @@
+{
+  "version": 1,
+  "avant": "2027-01-02",
+  "empreinteDonnees": "5e7c357ae80af0df1f85c1a756e14add7e66b2bd90e35e795646150ab9f92250",
+  "protocole": "Résultats à 90 min 2024 pour amorçage ; choix de 6 configurations sur 2025 (intersection commune), configuration figée puis test final 2026. Résultats du jour et futurs exclus. Pas de réglage sur le test final. Données rétrospectives récupérées aujourd’hui, pas archives horodatées avant match.",
+  "selection": {
+    "prior": 20,
+    "demiVie": 365
+  },
+  "validation": {
+    "comparaisons": [
+      {
+        "configuration": {
+          "prior": 20,
+          "demiVie": 365
+        },
+        "n": 3019,
+        "brier": 0.5924413787391389,
+        "logLoss": 0.9928811963494685,
+        "accuracy": 0.515071215634316
+      },
+      {
+        "configuration": {
+          "prior": 10,
+          "demiVie": 365
+        },
+        "n": 3019,
+        "brier": 0.5926261584187463,
+        "logLoss": 0.9935116483833586,
+        "accuracy": 0.514408744617423
+      },
+      {
+        "configuration": {
+          "prior": 5,
+          "demiVie": 365
+        },
+        "n": 3019,
+        "brier": 0.5927572121791502,
+        "logLoss": 0.9938448694614835,
+        "accuracy": 0.5140775091089764
+      },
+      {
+        "configuration": {
+          "prior": 20,
+          "demiVie": 180
+        },
+        "n": 3019,
+        "brier": 0.5939144720365547,
+        "logLoss": 0.9950506286397565,
+        "accuracy": 0.5167273931765485
+      },
+      {
+        "configuration": {
+          "prior": 10,
+          "demiVie": 180
+        },
+        "n": 3019,
+        "brier": 0.5940350105432614,
+        "logLoss": 0.9956146044067539,
+        "accuracy": 0.5167273931765485
+      },
+      {
+        "configuration": {
+          "prior": 5,
+          "demiVie": 180
+        },
+        "n": 3019,
+        "brier": 0.5941657853748221,
+        "logLoss": 0.9960093425840885,
+        "accuracy": 0.5177210997018881
+      }
+    ],
+    "baseline": {
+      "n": 3019,
+      "brier": 0.602273685054645,
+      "logLoss": 1.007174147661598,
+      "accuracy": 0.5064590924147069
+    },
+    "baselineTous": {
+      "n": 3177,
+      "brier": 0.6032320289053067,
+      "logLoss": 1.008528446887743,
+      "accuracy": 0.5055083412023922
+    }
+  },
+  "testFinal": {
+    "periode": {
+      "de": "2026-01-01",
+      "a": "2027-01-02"
+    },
+    "baseline": {
+      "n": 2958,
+      "brier": 0.6086964850749061,
+      "logLoss": 1.0165081690473667,
+      "accuracy": 0.4966193373901285
+    },
+    "candidat": {
+      "n": 2958,
+      "brier": 0.5993172518246547,
+      "logLoss": 1.003410397817632,
+      "accuracy": 0.5077755240027045
+    },
+    "baselineTous": {
+      "n": 3135,
+      "brier": 0.6081859875098554,
+      "logLoss": 1.0158371922509961,
+      "accuracy": 0.49728867623604467
+    },
+    "intervallesDifferenceCandidatMoinsBaseline": {
+      "brier": {
+        "de": -0.013944057624407823,
+        "a": -0.0050354670419316405,
+        "blocs": 228,
+        "iterations": 2000
+      },
+      "logLoss": {
+        "de": -0.01981533222441183,
+        "a": -0.006434172762170048,
+        "blocs": 228,
+        "iterations": 2000
+      }
+    },
+    "parCompetition": [
+      {
+        "code": "eng.1",
+        "baseline": {
+          "n": 365,
+          "brier": 0.6431416138367176,
+          "logLoss": 1.0640568479295793,
+          "accuracy": 0.4575342465753425
+        },
+        "candidat": {
+          "n": 365,
+          "brier": 0.6351909576304794,
+          "logLoss": 1.05277986327819,
+          "accuracy": 0.4547945205479452
+        },
+        "baselineDisponible": 372
+      },
+      {
+        "code": "eng.2",
+        "baseline": {
+          "n": 551,
+          "brier": 0.6431988365569064,
+          "logLoss": 1.0627738496829644,
+          "accuracy": 0.43738656987295826
+        },
+        "candidat": {
+          "n": 551,
+          "brier": 0.6425453370659614,
+          "logLoss": 1.0634408243363576,
+          "accuracy": 0.4337568058076225
+        },
+        "baselineDisponible": 562
+      },
+      {
+        "code": "esp.1",
+        "baseline": {
+          "n": 367,
+          "brier": 0.5866858015035048,
+          "logLoss": 0.9866764690798369,
+          "accuracy": 0.5095367847411444
+        },
+        "candidat": {
+          "n": 367,
+          "brier": 0.5796394004494894,
+          "logLoss": 0.9766674157732822,
+          "accuracy": 0.5313351498637602
+        },
+        "baselineDisponible": 376
+      },
+      {
+        "code": "ita.1",
+        "baseline": {
+          "n": 367,
+          "brier": 0.578135095699952,
+          "logLoss": 0.9752962662364183,
+          "accuracy": 0.5504087193460491
+        },
+        "candidat": {
+          "n": 367,
+          "brier": 0.5651859954711195,
+          "logLoss": 0.9572906667202182,
+          "accuracy": 0.5613079019073569
+        },
+        "baselineDisponible": 374
+      },
+      {
+        "code": "por.1",
+        "baseline": {
+          "n": 296,
+          "brier": 0.5644221574218303,
+          "logLoss": 0.950946990345131,
+          "accuracy": 0.5236486486486487
+        },
+        "candidat": {
+          "n": 296,
+          "brier": 0.5486882371267282,
+          "logLoss": 0.9259941154196606,
+          "accuracy": 0.5608108108108109
+        },
+        "baselineDisponible": 301
+      },
+      {
+        "code": "ned.1",
+        "baseline": {
+          "n": 296,
+          "brier": 0.6128920361062509,
+          "logLoss": 1.026117731803422,
+          "accuracy": 0.5
+        },
+        "candidat": {
+          "n": 296,
+          "brier": 0.6119978955990841,
+          "logLoss": 1.0236988375198297,
+          "accuracy": 0.4966216216216216
+        },
+        "baselineDisponible": 303
+      },
+      {
+        "code": "fra.1",
+        "baseline": {
+          "n": 277,
+          "brier": 0.6181421444513303,
+          "logLoss": 1.0307452101471823,
+          "accuracy": 0.5126353790613718
+        },
+        "candidat": {
+          "n": 277,
+          "brier": 0.6061334976762025,
+          "logLoss": 1.0102144022120136,
+          "accuracy": 0.5126353790613718
+        },
+        "baselineDisponible": 283
+      },
+      {
+        "code": "ger.1",
+        "baseline": {
+          "n": 283,
+          "brier": 0.5916056015868497,
+          "logLoss": 0.9952059161470209,
+          "accuracy": 0.5371024734982333
+        },
+        "candidat": {
+          "n": 283,
+          "brier": 0.584007884547904,
+          "logLoss": 0.9847547222422666,
+          "accuracy": 0.5406360424028268
+        },
+        "baselineDisponible": 291
+      },
+      {
+        "code": "uefa.champions",
+        "baseline": {
+          "n": 132,
+          "brier": 0.6170956086067646,
+          "logLoss": 1.0235165113796612,
+          "accuracy": 0.48484848484848486
+        },
+        "candidat": {
+          "n": 132,
+          "brier": 0.5948270812513287,
+          "logLoss": 1.0056542456519577,
+          "accuracy": 0.5303030303030303
+        },
+        "baselineDisponible": 169
+      },
+      {
+        "code": "caf.nations_qual",
+        "baseline": {
+          "n": 24,
+          "brier": 0.6372626959227039,
+          "logLoss": 1.0559581155407203,
+          "accuracy": 0.4583333333333333
+        },
+        "candidat": {
+          "n": 24,
+          "brier": 0.4787020891923788,
+          "logLoss": 0.8222644108388245,
+          "accuracy": 0.75
+        },
+        "baselineDisponible": 104
+      },
+      {
+        "code": "fifa.worldq.caf",
+        "baseline": {
+          "n": 0
+        },
+        "candidat": {
+          "n": 0
+        },
+        "baselineDisponible": 0
+      }
+    ]
+  },
+  "historique": {
+    "n": 9666,
+    "invalides": 0,
+    "conflits": 0,
+    "du": "2024-01-01",
+    "au": "2027-01-01"
+  },
+  "decision": {
+    "gainGlobal": true,
+    "competitionsEligibles": [
+      "eng.1",
+      "esp.1",
+      "ita.1",
+      "por.1",
+      "ned.1",
+      "fra.1",
+      "ger.1"
+    ],
+    "activationAutomatique": false,
+    "limites": "Validation rétrospective uniquement ; composition, blessures et xG absents ; pas de mesure de rentabilité. Les compétitions à moins de 200 prévisions appariées ne sont pas éligibles."
+  }
+}
